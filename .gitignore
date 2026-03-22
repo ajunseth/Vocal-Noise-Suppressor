@@ -1,0 +1,8 @@
+build/
+.vs/
+CMakeUserPresets.json
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
